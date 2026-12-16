@@ -2,4 +2,4 @@ def greet(name: str) -> str:
     return f"Hello, {name}!"
 
 
-# smoke test commit
+# smoke test commit 2
